@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <title>Получение SMS</title>
+</head>
+<body>
+    <h1>Входящие сообщения</h1>
+    <form method="post">
+        <button type="submit">Обновить сообщения</button>
+    </form>
+    <ul>
+        {% for msg in messages %}
+            <li>{{ msg.sender }}: {{ msg.text }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
